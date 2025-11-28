@@ -1,10 +1,12 @@
-const { createSpaRouter } = require("./builder");
+// src/index.js
+// -----------------------------------------------------------------------------
+// Public API export for the spa-router package.
+// -----------------------------------------------------------------------------
 
-function spaRouter(ctx) {
-  return createSpaRouter(ctx.socket);
-}
+const { createSpaRouter } = require("./builder");
+const core = require("./core");
 
 module.exports = {
-  spaRouter,
   createSpaRouter,
+  ...core,
 };
